@@ -28,7 +28,7 @@ Before you begin, ensure you have:
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
+   git clone <github.com:SilentDev3/Truck.Status.git>
    cd Truck.Status
    ```
 
